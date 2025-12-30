@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+<link
+  rel="stylesheet"
+  href="https://use.fontawesome.com/releases/v6.5.1/css/all.css"
+/>
+   
+    <title>Vaishnavi – Portfolio</title>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+  (function () {
+    emailjs.init("YOUR_PUBLIC_KEY");
+  })();
+</script>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class ="header">
+  
+  <!-- Left: Profile -->
+  <div style="display:flex; align-items:center; gap:12px;">
+    <img src="images/folder/profile.jpeg" alt="Vaishnavi profile picture"
+         style="width:48px; height:48px; border-radius:50%; object-fit:cover;">
+    <div>
+      <h1 style="margin:0; font-size:18px; font-weight:600;">Vaishnavi</h1>
+      <p style="margin:0; font-size:12px; color:#666;">Web Developer Intern</p>
+    </div>
+  </div>
+
+  <!-- Navigation + Emoji Icons -->
+  <nav class="nav">
+
+    <a href="#index" class="nav-link">Intro</a>
+    <a href="#about" class="nav-link">About</a>
+    <!-- <a href="project.html" style="text-decoration:none; color:#333;">Projects</a> -->
+    <a href="#contact" class="nav-link">Contact</a>
+
+    <!-- Emoji Icons -->
+    <a href="https://www.linkedin.com/in/vaishnavi-a-4620bb287" target="_blank" class="nav-link" title="LinkedIn">
+  <i class="fa-brands fa-linkedin-in"></i>
+</a>
+
+<a href="https://github.com" target="_blank" class="nav-link" title="GitHub">
+  <i class="fa-brands fa-github"></i>
+</a>
+
+<a href="mailto:vaish.vasu07@gmail.com" class="nav-link" title="Email">
+  <i class="fa-solid fa-envelope"></i>
+</a>
+
+<a href="tel:+916363681806" class="nav-link" title="Phone">
+  <i class="fa-solid fa-phone"></i>
+</a>
+
+  </nav>
+</header>
+<!-- HERO SECTION -->
+<section class="hero">
+
+  <!-- Grey card -->
+  <div class ="hero-card">
+
+    <p style="margin:0; color:#666;">Hey, I am</p>
+
+    <h1 style="
+      margin:10px 0;
+      font-size:60px;
+      line-height:1.1;
+    ">
+      Vaishnavi A
+    </h1>
+
+    <p style="
+      margin-top:20px;
+      color:#555;
+      font-size:16px;
+      max-width:420px;
+    ">
+      A web developer intern passionate about building clean, simple and
+      user-friendly websites. 
+    </p>
+
+    <a href="#projects" class ="btn">
+      See My Projects →
+    </a>
+
+     <a href="images/folder/Resume.pdf" download class ="btn outline">
+    Download CV
+    </a>
+  </div>
+
+  <!-- Overlapping image -->
+   
+  <img src="images/folder/profile2.png" alt="Profile image"
+    style="
+      position:absolute;
+      right:-50px;
+      top: 0px;;
+      height:500px;
+      width:500px;
+      border-radius:18px;
+      z-index:2;
+      filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.15));">
+    
+
+</section>
+
+<!-- MAIN CONTENT -->
+<section id = "about" class="card">
+  <h2 style="
+display:flex;
+align-items:center;
+gap:10px;
+color:#5a3d3d;
+">
+<span style="width:6px; height:24px; background:#c08a8a; border-radius:4px;"></span>
+About Me 🙋‍♀️
+</h2>
+  <p style="line-height:1.6;">
+    Hello! I'm Vaishnavi, a passionate and dedicated web developer intern with a keen interest
+    in creating user-friendly and visually appealing websites.
+  </p>
+  <p style="line-height:1.6;">
+    I am currently focused on strengthening my front-end development skills and gaining
+    real-world experience through projects and internships. </p>
+  <p>I believe in continuous learning and improving my problem-solving abilities with every project I work on.
+  </p>
+</section>
+
+<section class ="card">
+ <h2 style="
+display:flex;
+align-items:center;
+gap:10px;
+color:#5a3d3d;
+">
+<span style="width:6px; height:24px; background:#c08a8a; border-radius:4px;"></span>
+Skills↴
+</h2>
+
+  <!-- FLEX CONTAINER -->
+  <div style="display:flex; gap:60px; margin-top:20px;">
+
+    <div>
+      <h4>Web Technologies</h4>
+      <ul>
+        <li>HTML5</li>
+        <li>CSS (Basic)</li>
+        <li>JavaScript (Basic)</li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Programming & Tools</h4>
+      <ul>
+        <li>Java (Basics)</li>
+        <li>Git & GitHub</li>
+        <li>VS Code</li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Other Skills</h4>
+      <ul>
+        <li>Problem Solving</li>
+        <li>Basic UI Design</li>
+        <li>Continuous Learning</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<section class = "card">
+ <h2 style="
+display:flex;
+align-items:center;
+gap:10px;
+color:#5a3d3d;
+">
+<span style="width:6px; height:24px; background:#c08a8a; border-radius:4px;"></span>
+Educational Background⁙
+</h2>
+
+  <p>
+    <strong>Bachelor’s Degree (Currently Pursuing)</strong><br>
+    Computer Science And Design<br>
+    K. S Institute Of Technology<br>
+    [2022 – 2026]
+  </p>
+
+  <p>
+    <strong>Higher Secondary Education</strong><br>
+    RV PU College<br>
+    [2020 - 2022]
+  </p>
+</section>
+
+
+<main class="main"> 
+
+ <section id="projects" class="projects-section">
+    <h2>Projects 💼</h2>
+
+    <div class="projects-grid">
+
+<details class="project-card">
+
+  <summary class="project-summary">
+    <h3 style="margin-top:0;">Portfolio Website</h3>
+    <p>A personal portfolio built using pure HTML.</p>
+    <span style="font-size:14px; color:#555;">Read more ⌄</span>
+  </summary>
+
+  <div class="projects-grid">
+    <p>
+      This portfolio website showcases my personal profile, skills,
+      educational background, and projects. It is built using pure HTML
+      with inline CSS and focuses on clean layout, simplicity, and
+      beginner-friendly design.
+    </p>
+
+    <p>
+      <strong>Features:</strong>
+      <ul>
+        <li>Intro, About, Projects, Contact pages</li>
+        <li>Inline CSS styling</li>
+        <li>Hover interactions</li>
+        <li>Minimal and aesthetic layout</li>
+      </ul>
+    </p>
+  </div>
+
+</details>
+
+<details class="project-card">
+<summary class="project-summary">
+    <h3 style="margin-top:0;">Resume builder</h3>
+    <p>A Resume building website  built using HTML , CSS and JavaScript.</p>
+    <span style="font-size:14px; color:#555;">Read more ⌄</span>
+  </summary>
+  
+  <div class="projects-grid">
+    <p>
+      Built a fully responsive, no-backend Resume Builder with live preview, multiple templates,
+   theme toggle, autosave, and seamless PDF downloads using jsPDF + html2canvas—
+    delivering a smooth, professional resume creation experience right in the browser
+    </p>
+
+  </div>
+ <p>
+      <strong>Features:</strong>
+      <ul>
+        <li>A realtime Resume builder</li>
+        <li> CSS styling</li>
+        <li>Toggle effects</li>
+        <li>Minimal and aesthetic layout</li>
+        <li>Downloading and autosaving options</li>
+        <li> Themes available to effectively score ATS points </li>
+      </ul>
+    </p>
+</details>
+
+<details class="project-card">
+
+<summary class="project-summary">
+    <h3 style="margin-top:0;">In Your Face: VS extension </h3>
+    <p>A VS extension done completely based on the NodeJS </p>
+    <span style="font-size:14px; color:#555;">Read more ⌄</span>
+  </summary>
+<div class="projects-grid">
+    <p>
+      Created an extension with the help of NodeJS which is used to detect the errors in the code
+and return the numbers of error occured/ present in your code
+    </p>
+
+  </div>
+ <p>
+      <strong>Features:</strong>
+      <ul>
+        <li>A code detector which suits your vibe </li>
+        <li> Desinged to detect the code error and the number of code error  </li>
+        <li> Helpful to debug the code by accessing the line where the error occured shown by the extension</li>
+        <li> Engaging you for a good coding experience </li>
+      </ul>
+    </p>
+</details>
+<details class="project-card">
+
+<summary class="project-summary">
+    <h3 style="margin-top:0;">Photobooth Studio </h3>
+    <p>A Phhotobooth Studio website  built using HTML , CSS , TypeScript and React </p>
+    <span style="font-size:14px; color:#555;">Read more ⌄</span>
+  </summary>
+<div class="projects-grid">
+    <p>
+      Developed a React + TypeScript Photobooth Studio that lets users capture, upload, filter,
+theme, and generate downloadable photo strips, offering a fun, clean, and engaging online
+experience.
+
+    </p>
+
+  </div>
+ <p>
+      <strong>Features:</strong>
+      <ul>
+        <li>A Photobooth which you can vibe with</li>
+        <li> Can Choose filters and play around with stickers </li>
+        <li>Minimal and aesthetic layout</li>
+        <li>Downloading options</li>
+        <li> Engaging online experience </li>
+      </ul>
+    </p>
+</details>
+<details class="project-card">
+<summary class="project-summary">
+    <h3 style="margin-top:0;">Memo Match </h3>
+    <p>A memory testing website  built using HTML ,CSS ,JavaScript and ReactJS.</p>
+    <span style="font-size:14px; color:#555;">Read more ⌄</span>
+  </summary>
+  
+ <div class="projects-grid">
+    <p>
+      Built a fully interactive, mobile-friendly Memory Card Game with smooth animations, live
+move/match tracking, responsive design, and a pastel-themed light/dark UI for an engaging
+and visually pleasing gameplay experience.
+
+    </p>
+
+  </div>
+ <p>
+      <strong>Features:</strong>
+      <ul>
+        <li> Testing the user's memory through the fun game</li>
+        <li> Pastel theme to keep the web page minimalistic</li>
+        <li>Minimal and aesthetic layout</li>
+        
+      </ul>
+    </p>
+</details>
+
+<details class="project-card">
+
+  <summary class="project-summary">
+    <h3 style="margin-top:0;">Pupman's Bone Hunt : Maze Escape</h3>
+    <p>A fun game website built using HTML and JavaScript.</p>
+    <span style="font-size:14px; color:#555;">Read more ⌄</span>
+  </summary>
+
+  <div class="projects-grid">
+    <p>
+      Built Pupman: Bone Hunt, a 2D browser game using HTML5 Canvas and JavaScript with
+smooth movement, collision detection, scoring, and responsive mobile/desktop controls.
+Optimized performance, added pixel-art visuals, dynamic obstacles, difficulty scaling, and
+modular JS architecture for an engaging gameplay loop.
+
+    </p>
+
+    <p>
+      <strong>Features:</strong>
+      <ul>
+        <li>Mobile/ desktop controls</li>
+        <li>Fun game to play during boredom</li>
+        <li> Built from the idea of the pacman</li>
+      </ul>
+    </p>
+  </div>
+
+</details>
+</div>
+</section>
+ 
+</main>
+
+
+<section id="contact" class="contact-section">
+  <div class="contact-card">
+
+    <h2 style="
+      margin-top:0;
+      font-size:28px;
+      margin-bottom:10px;
+    ">
+      Contact Me 📩
+    </h2>
+
+    <p style="
+      margin-top:0;
+      margin-bottom:30px;
+      color:#666;
+      font-size:14px;
+    ">
+      Feel free to reach out for collaborations or queries.
+    </p>
+
+    <form class="contact-form">
+
+      <label>Name</label><br>
+      <input type="text" required class="form-input">
+        
+
+      <label>Email</label><br>
+      <input type="email" required class="form-input">
+
+      <label>Message</label><br>
+      <textarea class="form-input"></textarea>
+
+      <button type="submit" class ="contact-btn">
+        Send Message
+      </button>
+
+    </form>
+
+    <p style="
+      margin-top:25px;
+      font-size:14px;
+      color:#555;
+      text-align:center;
+    ">
+      📧 vaish.vasu07@gmail.com
+    </p>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class ="footer">
+    © 2025 Vaishnavi
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
